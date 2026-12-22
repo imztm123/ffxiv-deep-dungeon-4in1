@@ -42,7 +42,7 @@ FF14 国服**深层迷宫（深宫）** 用的兜底辅助脚本，基于 `Somet
 | --- | --- |
 | **FF14 国服客户端** | 国服中文客户端 |
 | **SomethingNeedDoing（SND）** | 已针对 **v15.20** 接口适配；宏类型选 `Lua` |
-| **MiniToolbox_Combat** | 我做的插件（作者 ZTM）。提供地宫模式（`/mtc-deep` 遁地参数 -7）、`/mtc` 面板等工具箱功能，是挖宝效率的核心。还可以黑掉冲刺CD。**必须安装** |
+| **MiniToolbox_Combat** | 我做的插件（作者 LeftEarbud）。提供地宫模式（`/mtc-deep` 遁地参数 -7）、`/mtc` 面板等工具箱功能，是挖宝效率的核心。还可以黑掉冲刺CD。**必须安装** |
 | **XTP（XteleportOnline）** | 提供 `/stp` 坐标瞬移。本脚本的「埋藏宝藏兜底」靠它飞到宝箱上开箱。**必须安装** |
 | **ACR** | 主刷本 / 挖宝脚本需要；本兜底脚本不依赖，但建议都开着 |
 
@@ -53,7 +53,7 @@ FF14 国服**深层迷宫（深宫）** 用的兜底辅助脚本，基于 `Somet
    ```text
    https://raw.githubusercontent.com/imztm123/ZTMminitools/main/pluginmaster.json
    ```
-3. 保存后到「所有插件」搜 **Mini Toolbox_Combat** 安装即可（作者 ZTM，当前 v1.2.2）
+3. 保存后到「所有插件」搜 **Mini Toolbox_Combat** 安装即可（作者 LeftEarbud，当前 v1.2.3）
 
 > 快捷指令：`/mtc` 打开面板，`/mtc-deep` 进入地宫模式（遁地参数 -7），`/mtc-ground` 回到地面。
 
